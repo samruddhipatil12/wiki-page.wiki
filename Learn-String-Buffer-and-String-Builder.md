@@ -1,4 +1,4 @@
-# What is String Buffer ? 
+# 1. What is String Buffer ? 
 
 
 * In Java, a String Buffer is a class that represents a mutable sequence of characters. "Mutable" means it can be changed or modified after it is created.
