@@ -9,7 +9,7 @@
 
 ## 1.1 When we use string buffer ?
 
-* We use StringBuffer in Java when we need to work with strings that may change frequently.
+* We use String Buffer in Java when we need to work with strings that may change frequently.
 * For example, if you're building a long string by adding smaller strings together, or if you're making a lot of modifications to a string (like 
   inserting or deleting characters), String Buffer can be more efficient than regular strings because it allows you to modify the content without 
   creating new string objects each time.
@@ -23,5 +23,21 @@
   String Builder is not synchronized, meaning it's not thread-safe. This makes String Builder faster in single-threaded applications but not suitable for 
   concurrent (multi-threaded) environments.
 * So, if you're working in a single-threaded environment and need to manipulate strings dynamically, String Builder is the way to go for efficiency.
+
+## 2.1 When we use string builder ?
+
+* We use StringBuilder in Java when we want to manipulate strings in a single-threaded environment and need better performance.
+* For instance, if you're creating or modifying strings frequently but don't need to worry about multiple threads accessing the same data simultaneously, 
+  String Builder is a good choice. It's faster than String Buffer because it's not synchronized, meaning it's optimized for speed rather than thread 
+  safety.
+* So, whenever you have string operations in a single-threaded program and performance is critical, String Builder is the way to go.
+
+### Threaded Environment :
+* A threaded environment, also known as a multi-threaded environment, refers to a situation where a computer program consists of multiple threads of 
+  execution that run concurrently.
+* A thread is a sequence of instructions that can be scheduled and executed independently by the operating system. In a threaded environment, multiple 
+  threads can execute simultaneously, allowing the program to perform multiple tasks concurrently.
+* Threaded environments are common in modern computer systems, especially in applications that require handling multiple tasks simultaneously or 
+  efficiently utilizing multi-core processors. Examples include web servers, database systems, video games, and multimedia applications.
 
   
