@@ -14,7 +14,6 @@
   inserting or deleting characters), String Buffer can be more efficient than regular strings because it allows you to modify the content without 
   creating new string objects each time.
 * So, whenever you have dynamic string operations where you need to make frequent changes, String Buffer comes in handy.
- 
 
 # 2. What is String Builder ?
 
@@ -39,5 +38,21 @@
   threads can execute simultaneously, allowing the program to perform multiple tasks concurrently.
 * Threaded environments are common in modern computer systems, especially in applications that require handling multiple tasks simultaneously or 
   efficiently utilizing multi-core processors. Examples include web servers, database systems, video games, and multimedia applications.
+
+# 3. What are available methods for string buffer and string builder ? 
+
+1. append(String str): Adds the specified string to the end of the current string.
+1. insert(int offset, String str): Inserts the specified string at the specified position within the current string.
+1. delete(int start, int end): Removes the characters from the string between the specified start and end indices.
+1. deleteCharAt(int index): Removes the character at the specified position in the string.
+1. replace(int start, int end, String str): Replaces the characters in the string between the specified start and end indices with the specified string.
+1. substring(int start): Returns a new string that is a substring of the current string, starting from the specified index.
+1. substring(int start, int end): Returns a new string that is a substring of the current string, starting from the specified start index and ending at 
+   the specified end index.
+1. length(): Returns the length (number of characters) of the current string.
+1. charAt(int index): Returns the character at the specified index in the current string.
+1. indexOf(String str): Returns the index within the current string of the first occurrence of the specified substring.
+
+ 
 
   
